@@ -1,0 +1,96 @@
+﻿================================================================================
+1. SHAPE & PRIMARY KEY ASSERTIONS
+================================================================================
+Fact Table Shape : 75,000 rows x 52 columns
+Dim Table Shape  : 320 rows x 15 columns
+Unique doctor_id in Fact : 320
+Unique doctor_id in Dim  : 320
+Orphaned doctor_id keys  : 0
+
+================================================================================
+APOLLO_APPOINTMENTS_FACT ù EXACT COLUMN SCHEMA (52 COLUMNS)
+================================================================================
+ idx                column_name   dtype  true_nulls  literal_'None'  n_unique                                                              sample_values
+   0             appointment_id  object           0               0     75000                                    [APPT5000001, APPT5000002, APPT5000003]
+   1                 patient_id  object           0               0     32705                                          [PAT117608, PAT128732, PAT137532]
+   2                  doctor_id  object           0               0       320                                                [DOC1035, DOC1049, DOC1033]
+   3           appointment_date  object           0               0      1096                                       [2023-11-15, 2023-03-13, 2022-02-07]
+   4            appointment_day  object           0               0         7                                                [Wednesday, Monday, Friday]
+   5    appointment_day_of_week   int64           0               0         7                                                                  [2, 0, 4]
+   6          appointment_month   int64           0               0        12                                                                 [11, 3, 2]
+   7        appointment_quarter  object           0               0         4                                                               [Q4, Q1, Q3]
+   8           appointment_year   int64           0               0         3                                                         [2023, 2022, 2024]
+   9           appointment_hour   int64           0               0        11                                                                [15, 9, 17]
+  10         appointment_minute   int64           0               0         4                                                                [30, 0, 15]
+  11                  time_slot  object           0               0        44                                                      [15:30, 09:00, 17:00]
+  12                time_of_day  object           0               0         3                                              [Afternoon, Morning, Evening]
+  13               booking_date  object           0               0      1096                                       [2023-11-14, 2023-03-05, 2022-02-07]
+  14          booking_lead_days   int64           0               0        31                                                                  [1, 8, 0]
+  15            booking_channel  object           0               0         5                                             [Apollo App, Website, Walk-In]
+  16           appointment_type  object           0               0         3                                     [In-Clinic, Video Consult, Home Visit]
+  17                  specialty  object           0               0        14                               [Cardiology, Paediatrics, General Physician]
+  18                       city  object           0               0        15                                                   [Bengaluru, Pune, Delhi]
+  19                      state  object           0               0        12                                            [Karnataka, Maharashtra, Delhi]
+  20              hospital_name  object           0               0        36 [Apollo Clinic Jayanagar, Apollo Spectra Pune, Apollo Spectra Koramangala]
+  21                patient_age   int64           0               0        85                                                                [76, 6, 69]
+  22                  age_group  object           0               0         6                          [Senior (60+), Child (0-12), Middle-aged (46-60)]
+  23             patient_gender  object           0               0         2                                                             [Female, Male]
+  24          patient_city_tier   int64           0               0         2                                                                     [1, 2]
+  25  patient_chronic_condition  object           0           28038         6                                       [None, Hypothyroidism, Hypertension]
+  26              apollo_member  object           0               0         2                                                                  [No, Yes]
+  27            membership_type  object           0           58225         3                                         [None, Apollo Silver, Apollo Gold]
+  28              reminder_type  object           0               0         4                          [SMS + WhatsApp, SMS Only, SMS + WhatsApp + Call]
+  29             reminders_sent   int64           0               0         4                                                                  [2, 1, 3]
+  30       patient_prior_visits   int64           0               0        10                                                                  [1, 0, 2]
+  31     patient_prior_no_shows   int64           0               0         7                                                                  [0, 1, 2]
+  32             is_first_visit   int64           0               0         2                                                                     [0, 1]
+  33               repeat_visit  object           0               0         2                                                                  [Yes, No]
+  34               visit_reason  object           0               0        14                           [Joint Pain, Fever & Infection, Routine Checkup]
+  35         appointment_status  object           0               0         4                                            [Completed, No-Show, Cancelled]
+  36                    no_show  object        2348               0         2                                                                  [No, Yes]
+  37               no_show_flag   int64           0               0         2                                                                     [0, 1]
+  38        cancellation_reason  object           0           69207         9                                             [None, Travel, Feeling Better]
+  39           consultation_fee   int64           0               0        79                                                          [2700, 1400, 600]
+  40               discount_pct   int64           0               0         5                                                                 [0, 15, 5]
+  41         actual_fee_charged   int64           0               0       304                                                          [2700, 1400, 600]
+  42         insurance_coverage  object           0               0         2                                                                  [No, Yes]
+  43         insurance_provider  object           0           51512         6                                   [None, Star Health, New India Assurance]
+  44   insurance_covered_amount   int64           0               0      2392                                                            [0, 3998, 1679]
+  45      patient_out_of_pocket   int64           0               0      1532                                                          [2700, 1400, 600]
+  46           revenue_realized   int64           0               0      1532                                                          [2700, 1400, 600]
+  47               payment_mode  object           0               0         8                                                   [UPI, Net Banking, Cash]
+  48          wait_time_minutes float64       19725               0        90                                                          [11.0, 21.0, 6.0]
+  49  consultation_duration_min float64       19725               0        43                                                          [40.0, 18.0, 6.0]
+  50 patient_satisfaction_score float64       19725               0        40                                                            [4.8, 4.1, 5.0]
+  51     doctor_utilization_pct float64       19725               0       431                                                         [84.2, 64.5, 75.6]
+
+================================================================================
+APOLLO_DOCTORS_DIM ù EXACT COLUMN SCHEMA (15 COLUMNS)
+================================================================================
+ idx           column_name   dtype  true_nulls  literal_'None'  n_unique                                                                 sample_values
+   0             doctor_id  object           0               0       320                                                   [DOC1001, DOC1002, DOC1003]
+   1           doctor_name  object           0               0       259                    [Dr. Deepa Sharma, Dr. Venkatesan Khan, Dr. Pradeep Menon]
+   2             specialty  object           0               0        14                                     [Urology, Paediatrics, General Physician]
+   3         qualification  object           0               0         8                                         [MBBS, MCh, MBBS, MS, FRCS, MBBS, DM]
+   4      experience_years   int64           0               0        30                                                                  [12, 25, 13]
+   5                  city  object           0               0        15                                               [Bengaluru, Chandigarh, Mumbai]
+   6                 state  object           0               0        12                                              [Karnataka, Punjab, Maharashtra]
+   7         hospital_name  object           0               0        36 [Apollo Hospital Bannerghatta, Apollo Clinic Sector 8, Apollo Clinic Andheri]
+   8      consultation_fee   int64           0               0        31                                                             [2300, 1200, 700]
+   9                rating float64           0               0        14                                                               [4.4, 4.5, 4.7]
+  10         total_reviews   int64           0               0       292                                                             [1502, 2453, 995]
+  11        available_days  object           0               0         4                                           [Mon-Fri, Mon-Sat, Mon-Wed-Fri-Sat]
+  12 avg_slot_duration_min   int64           0               0         4                                                                  [15, 10, 20]
+  13     accepts_insurance  object           0               0         2                                                                     [Yes, No]
+  14   teleconsult_enabled  object           0               0         2                                                                     [No, Yes]
+
+================================================================================
+3. STATUS DISTRIBUTION CHECK
+================================================================================
+Candidate status columns: ['appointment_status']
+appointment_status
+Completed    55275
+No-Show      11584
+Cancelled     5793
+Scheduled     2348
+Name: count, dtype: int64

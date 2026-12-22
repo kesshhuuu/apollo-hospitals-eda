@@ -1,0 +1,82 @@
+================================================================================
+PHASE 4: FINANCIAL PERFORMANCE, DOCTOR UTILISATION & SERVICE QUALITY
+================================================================================
+
+--- 1. NETWORK REVENUE & NO-SHOW LEAKAGE OVERVIEW (INR ₹) ---
+                           category  appointments  net_amount_inr  gross_fee_benchmark_inr  avg_per_appointment_inr
+Realized Revenue (Completed Visits)         55275      73893798.0               89826000.0                  1336.84
+    Direct Revenue Lost to No-Shows         11584             0.0               19725460.0                     0.00
+Foregone Revenue from Cancellations          5793             0.0                9386035.0                     0.00
+
+--- 2. SPECIALTY REVENUE, LEAKAGE, UTILISATION & QUALITY (COMPLETED SCOPED) ---
+        specialty  completed_visits  realized_revenue_inr  avg_realized_rev_inr  avg_wait_min  avg_duration_min  avg_satisfaction  avg_doctor_util_pct  no_show_visits  noshow_revenue_lost_inr
+General Physician             14981               9479887                632.79         11.53             17.87              4.07                76.59            3049                  2475640
+        Neurology              3899               8096193               2076.48         11.64             19.71              4.07                76.63             515                  1345320
+      Dermatology              5347               6988114               1306.92         11.77             17.95              4.06                76.42            1608                  2603230
+       Cardiology              3507               6806264               1940.77         11.59             22.70              4.06                76.81             629                  1569230
+     Orthopaedics              4189               6481212               1547.20         11.70             20.59              4.08                76.43             810                  1586750
+       Psychiatry              1958               5169997               2640.45         11.34             14.91              4.02                76.18             711                  2336685
+      Gynaecology              3134               4699721               1499.59         11.62             17.06              4.06                76.80             569                  1085765
+      Paediatrics              4900               4653661                949.73         11.18             18.82              4.06                76.66             756                   933945
+              ENT              3845               4631214               1204.48         11.30             19.21              4.08                76.33             988                  1493260
+ Gastroenterology              1972               3740521               1896.82         11.39             15.00              4.07                77.26             377                   903445
+      Pulmonology              1961               3536133               1803.23         11.39             20.48              4.05                76.35             394                   899965
+    Ophthalmology              2349               3446277               1467.13         12.02             17.76              4.07                76.19             503                   910185
+          Urology              1729               3438326               1988.62         11.91             15.56              4.10                76.44             320                   783650
+    Endocrinology              1504               2726278               1812.68         11.46             17.11              4.08                77.15             355                   798390
+
+--- 3. APPOINTMENT TYPE REVENUE & SERVICE QUALITY (COMPLETED SCOPED) ---
+appointment_type  completed_visits  realized_revenue_inr  avg_realized_rev_inr  avg_wait_min  avg_satisfaction
+       In-Clinic             37938              49312949               1299.83         11.50              4.07
+      Home Visit              6436              12614871               1960.05         11.64              4.07
+   Video Consult             10901              11965978               1097.70         11.68              4.07
+
+--- 4. TOP REVENUE CITIES (15-CITY NETWORK, COMPLETED SCOPED) ---
+      city  completed_visits  realized_revenue_inr  avg_rev_per_visit_inr  revenue_share_pct
+ Bengaluru              6405               9990616                1559.82              13.52
+     Delhi              7834               9958247                1271.16              13.48
+    Mumbai              7318               8989613                1228.42              12.17
+ Hyderabad              5496               7503245                1365.22              10.15
+   Chennai              5132               7188473                1400.72               9.73
+   Kolkata              4280               6543084                1528.76               8.85
+      Pune              3179               4734139                1489.19               6.41
+ Ahmedabad              2607               3956890                1517.79               5.35
+   Lucknow              2254               3177444                1409.69               4.30
+    Indore              1679               2223207                1324.13               3.01
+Chandigarh              1842               2221091                1205.80               3.01
+    Jaipur              2005               2199116                1096.82               2.98
+Coimbatore              1696               1792804                1057.08               2.43
+     Kochi              2030               1731448                 852.93               2.34
+    Bhopal              1518               1684381                1109.61               2.28
+
+--- 5. PAYMENT MODE MIX (COMPLETED SCOPED) ---
+payment_mode  completed_visits  realized_revenue_inr  avg_ticket_inr  visit_share_pct
+   Insurance             11641               5744092          493.44            21.06
+  Debit Card              7353              11513741         1565.86            13.30
+ Net Banking              7349              11477401         1561.76            13.30
+  Apollo Pay              7324              11524032         1573.46            13.25
+         UPI              7259              11242692         1548.79            13.13
+ Credit Card              7213              11299512         1566.55            13.05
+        Cash              7136              11092328         1554.42            12.91
+
+--- 6. INSURANCE COVERAGE & OUT-OF-POCKET IMPACT (COMPLETED SCOPED) ---
+insurance_coverage  insurance_provider  completed_visits  avg_actual_fee_inr  avg_insurance_covered_inr  avg_out_of_pocket_inr
+                No                None             37523             1562.82                       0.00                1562.82
+               Yes       Bajaj Allianz              3606             1550.93                     694.01                 856.92
+               Yes New India Assurance              3598             1551.80                     680.96                 870.84
+               Yes           Niva Bupa              3541             1545.08                     701.46                 843.61
+               Yes         Star Health              3510             1561.37                     692.65                 868.72
+               Yes           HDFC ERGO              3497             1572.99                     717.31                 855.67
+
+--- 7. WAIT TIME & SATISFACTION BY TIME OF DAY (COMPLETED SCOPED) ---
+time_of_day  completed_visits  mean_wait_min  median_wait_min  p90_wait_min  mean_satisfaction
+  Afternoon             17270          11.55              8.0          27.0               4.07
+    Evening             10718          11.55              8.0          27.0               4.07
+    Morning             27287          11.55              8.0          27.0               4.06
+
+--- 8. STATISTICAL CORRELATIONS & HYPOTHESIS TESTS ---
+                                           hypothesis_test                                   statistic    p_value                                                interpretation
+     Out-of-Pocket: Insured vs. Uninsured (Mann-Whitney U)                             U = 153,111,432 0.0000e+00          Mean OOP ₹859.18 (Insured) vs. ₹1,562.82 (Uninsured)
+  Consultation Duration vs. Satisfaction Score (Completed) Pearson r = -0.0035, Spearman rho = -0.0043 4.0988e-01                            Weak/negligible linear correlation
+      Wait Time Minutes vs. Satisfaction Score (Completed)                          Pearson r = 0.0086 4.2756e-02                                         Minimal linear effect
+Doctor Experience Years vs. Consultation Fee (320 Doctors)   Pearson r = 0.2780, Spearman rho = 0.2637 4.3261e-07 Senior doctors command significantly higher consultation fees

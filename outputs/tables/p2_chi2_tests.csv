@@ -1,0 +1,8 @@
+feature,chi2_stat,dof,p_value,cramers_v,significant_005
+booking_channel,247.08,4,2.7688e-52,0.0583,True
+appointment_type,1572.62,2,0.0000e+00,0.1471,True
+specialty,554.46,13,3.8457e-110,0.0874,True
+city,59.96,14,1.1914e-07,0.0287,True
+time_of_day,248.09,2,1.3418e-54,0.0584,True
+is_weekend,163.74,1,1.7255e-37,0.0475,True
+lead_time_bucket,147.09,4,8.5419e-31,0.045,True

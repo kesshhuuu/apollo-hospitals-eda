@@ -1,0 +1,109 @@
+================================================================================
+PHASE 2: BUSINESS OVERVIEW & NO-SHOW BEHAVIOURAL ANALYSIS
+================================================================================
+
+--- 1. QUARTERLY PERFORMANCE (2022-2024) ---
+ appointment_year appointment_quarter  resolved_appointments  completed_count  no_show_count  cancelled_count  no_show_rate_pct  completion_rate_pct
+             2022                  Q1                   6523             4967           1036              520             15.88                76.15
+             2022                  Q2                   5782             4398            934              450             16.15                76.06
+             2022                  Q3                   5783             4407            926              450             16.01                76.21
+             2022                  Q4                   6780             5169           1083              528             15.97                76.24
+             2023                  Q1                   6487             4969           1044              474             16.09                76.60
+             2023                  Q2                   5862             4470            915              477             15.61                76.25
+             2023                  Q3                   5707             4343            892              472             15.63                76.10
+             2023                  Q4                   6998             5325           1134              539             16.20                76.09
+             2024                  Q1                   6538             4997           1054              487             16.12                76.43
+             2024                  Q2                   5899             4489            922              488             15.63                76.10
+             2024                  Q3                   5777             4352            899              526             15.56                75.33
+             2024                  Q4                   4516             3389            745              382             16.50                75.04
+
+--- 2. BOOKING CHANNEL MIX & NO-SHOW RATE ---
+booking_channel  resolved_appointments  completed_count  no_show_count  cancelled_count  no_show_rate_pct  completion_rate_pct
+        Walk-In                   7281             5177           1520              584             20.88                71.10
+    Partner App                   3594             2645            651              298             18.11                73.59
+        Website                  17964            13369           3090             1505             17.20                74.42
+    Call Centre                  10855             8339           1650              866             15.20                76.82
+     Apollo App                  32958            25745           4673             2540             14.18                78.11
+
+--- 3. APPOINTMENT TYPE & TIME-OF-DAY / WEEKEND RISK ---
+appointment_type  resolved_appointments  completed_count  no_show_count  cancelled_count  no_show_rate_pct  completion_rate_pct
+      Home Visit                   9742             6436           2557              749             26.25                66.06
+   Video Consult                  15349            10901           3232             1216             21.06                71.02
+       In-Clinic                  47561            37938           5795             3828             12.18                79.77
+
+time_of_day  resolved_appointments  completed_count  no_show_count  cancelled_count  no_show_rate_pct  completion_rate_pct
+    Evening                  14553            10718           2673             1162             18.37                73.65
+  Afternoon                  23231            17270           4124             1837             17.75                74.34
+    Morning                  34868            27287           4787             2794             13.73                78.26
+
+       is_weekend  resolved_appointments  completed_count  no_show_count  cancelled_count  no_show_rate_pct  completion_rate_pct
+Weekend (Sat-Sun)                  20921            15361           3908             1652             18.68                73.42
+Weekday (Mon-Fri)                  51731            39914           7676             4141             14.84                77.16
+
+--- 4. SPECIALTY NO-SHOW RANKING (14 SPECIALTIES) ---
+        specialty  resolved_appointments  completed_count  no_show_count  cancelled_count  no_show_rate_pct  completion_rate_pct
+       Psychiatry                   2900             1958            711              231             24.52                67.52
+      Dermatology                   7566             5347           1608              611             21.25                70.67
+              ENT                   5211             3845            988              378             18.96                73.79
+    Endocrinology                   2024             1504            355              165             17.54                74.31
+    Ophthalmology                   3103             2349            503              251             16.21                75.70
+General Physician                  19654            14981           3049             1624             15.51                76.22
+      Pulmonology                   2549             1961            394              194             15.46                76.93
+     Orthopaedics                   5419             4189            810              420             14.95                77.30
+ Gastroenterology                   2527             1972            377              178             14.92                78.04
+          Urology                   2222             1729            320              173             14.40                77.81
+      Gynaecology                   3991             3134            569              288             14.26                78.53
+       Cardiology                   4484             3507            629              348             14.03                78.21
+      Paediatrics                   6185             4900            756              529             12.22                79.22
+        Neurology                   4817             3899            515              403             10.69                80.94
+
+--- 5. CITY NO-SHOW RANKING (15 CITIES) ---
+      city  patient_city_tier  resolved_appointments  completed_count  no_show_count  cancelled_count  no_show_rate_pct  completion_rate_pct
+    Bhopal                  1                    433              318             81               34             18.71                73.44
+   Lucknow                  2                   2287             1707            400              180             17.49                74.64
+    Mumbai                  1                   8864             6662           1519              683             17.14                75.16
+     Delhi                  1                   9483             7145           1608              730             16.96                75.35
+     Kochi                  1                    350              263             59               28             16.86                75.14
+   Kolkata                  1                   5114             3850            841              423             16.45                75.28
+    Jaipur                  2                   2192             1667            358              167             16.33                76.05
+ Ahmedabad                  2                   2720             2058            443              219             16.29                75.66
+    Bhopal                  2                   1568             1200            255              113             16.26                76.53
+   Lucknow                  1                    714              547            116               51             16.25                76.61
+    Indore                  1                    506              389             82               35             16.21                76.88
+     Kochi                  2                   2340             1767            379              194             16.20                75.51
+ Hyderabad                  1                   6655             5057           1073              525             16.12                75.99
+    Mumbai                  2                    870              656            140               74             16.09                75.40
+     Delhi                  2                    921              689            146               86             15.85                74.81
+ Ahmedabad                  1                    748              549            118               81             15.78                73.40
+   Kolkata                  2                    587              430             92               65             15.67                73.25
+ Bengaluru                  1                   7694             5903           1194              597             15.52                76.72
+    Jaipur                  1                    461              338             71               52             15.40                73.32
+Chandigarh                  2                   1754             1335            269              150             15.34                76.11
+ Hyderabad                  2                    574              439             87               48             15.16                76.48
+Coimbatore                  1                    429              334             65               30             15.15                77.86
+   Chennai                  1                   6127             4694            919              514             15.00                76.61
+   Chennai                  2                    575              438             86               51             14.96                76.17
+Chandigarh                  1                    652              507             94               51             14.42                77.76
+ Bengaluru                  2                    649              502             93               54             14.33                77.35
+Coimbatore                  2                   1733             1362            241              130             13.91                78.59
+    Indore                  2                   1643             1290            222              131             13.51                78.51
+      Pune                  1                   3719             2945            500              274             13.44                79.19
+      Pune                  2                    290              234             33               23             11.38                80.69
+
+--- 6. BOOKING LEAD-TIME BUCKET DECAY ---
+lead_time_bucket  resolved_appointments  completed_count  no_show_count  cancelled_count  no_show_rate_pct  completion_rate_pct
+   Same-Day (0d)                  20180            15377           3193             1610             15.82                76.20
+        1–2 Days                  18680            14615           2584             1481             13.83                78.24
+        3–7 Days                  22692            17161           3690             1841             16.26                75.63
+       8–14 Days                   8758             6438           1648              672             18.82                73.51
+      15–30 Days                   2342             1684            469              189             20.03                71.90
+
+--- 7. CHI-SQUARE STATISTICAL SIGNIFICANCE SUITE ---
+         feature  chi2_stat  dof     p_value  cramers_v  significant_005
+ booking_channel     247.08    4  2.7688e-52     0.0583             True
+appointment_type    1572.62    2  0.0000e+00     0.1471             True
+       specialty     554.46   13 3.8457e-110     0.0874             True
+            city      59.96   14  1.1914e-07     0.0287             True
+     time_of_day     248.09    2  1.3418e-54     0.0584             True
+      is_weekend     163.74    1  1.7255e-37     0.0475             True
+lead_time_bucket     147.09    4  8.5419e-31     0.0450             True

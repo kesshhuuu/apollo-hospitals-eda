@@ -1,0 +1,5 @@
+reminder_type,resolved_appointments,completed_count,no_show_count,cancelled_count,no_show_rate_pct,completion_rate_pct,pp_reduction_vs_baseline,relative_lift_pct
+No Reminder,10977,6766,3311,900,30.16,61.64,0.0,0.0
+SMS Only,14527,10985,2363,1179,16.27,75.62,-13.89,-46.05
+SMS + WhatsApp,25273,19933,3414,1926,13.51,78.87,-16.65,-55.21
+SMS + WhatsApp + Call,21875,17591,2496,1788,11.41,80.42,-18.75,-62.17

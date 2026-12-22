@@ -1,0 +1,6 @@
+booking_channel,resolved_appointments,completed_count,no_show_count,cancelled_count,no_show_rate_pct,completion_rate_pct
+Walk-In,7281,5177,1520,584,20.88,71.1
+Partner App,3594,2645,651,298,18.11,73.59
+Website,17964,13369,3090,1505,17.2,74.42
+Call Centre,10855,8339,1650,866,15.2,76.82
+Apollo App,32958,25745,4673,2540,14.18,78.11

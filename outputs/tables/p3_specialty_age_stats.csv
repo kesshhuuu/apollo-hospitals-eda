@@ -1,0 +1,4 @@
+specialty,total_bookings,mean_age,median_age,iqr_25,iqr_75,min_age,max_age
+Gynaecology,4113,41.7,42.0,25.0,59.0,1,85
+Paediatrics,6382,9.3,9.0,5.0,14.0,1,18
+Psychiatry,2989,42.0,42.0,25.0,59.0,1,85

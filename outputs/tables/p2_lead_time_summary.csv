@@ -1,0 +1,6 @@
+lead_time_bucket,resolved_appointments,completed_count,no_show_count,cancelled_count,no_show_rate_pct,completion_rate_pct
+Same-Day (0d),20180,15377,3193,1610,15.82,76.2
+1–2 Days,18680,14615,2584,1481,13.83,78.24
+3–7 Days,22692,17161,3690,1841,16.26,75.63
+8–14 Days,8758,6438,1648,672,18.82,73.51
+15–30 Days,2342,1684,469,189,20.03,71.9

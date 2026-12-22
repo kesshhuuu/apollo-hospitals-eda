@@ -1,0 +1,8 @@
+payment_mode,completed_visits,realized_revenue_inr,avg_ticket_inr,visit_share_pct
+Insurance,11641,5744092,493.44,21.06
+Debit Card,7353,11513741,1565.86,13.3
+Net Banking,7349,11477401,1561.76,13.3
+Apollo Pay,7324,11524032,1573.46,13.25
+UPI,7259,11242692,1548.79,13.13
+Credit Card,7213,11299512,1566.55,13.05
+Cash,7136,11092328,1554.42,12.91

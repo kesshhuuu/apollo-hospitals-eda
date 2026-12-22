@@ -1,0 +1,15 @@
+specialty,resolved_appointments,completed_count,no_show_count,cancelled_count,no_show_rate_pct,completion_rate_pct
+Psychiatry,2900,1958,711,231,24.52,67.52
+Dermatology,7566,5347,1608,611,21.25,70.67
+ENT,5211,3845,988,378,18.96,73.79
+Endocrinology,2024,1504,355,165,17.54,74.31
+Ophthalmology,3103,2349,503,251,16.21,75.7
+General Physician,19654,14981,3049,1624,15.51,76.22
+Pulmonology,2549,1961,394,194,15.46,76.93
+Orthopaedics,5419,4189,810,420,14.95,77.3
+Gastroenterology,2527,1972,377,178,14.92,78.04
+Urology,2222,1729,320,173,14.4,77.81
+Gynaecology,3991,3134,569,288,14.26,78.53
+Cardiology,4484,3507,629,348,14.03,78.21
+Paediatrics,6185,4900,756,529,12.22,79.22
+Neurology,4817,3899,515,403,10.69,80.94

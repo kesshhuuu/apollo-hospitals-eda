@@ -1,0 +1,4 @@
+apollo_member,membership_type,resolved_appointments,completed_count,no_show_count,cancelled_count,no_show_rate_pct,completion_rate_pct
+No,None,56428,42402,9530,4496,16.89,75.14
+Yes,Apollo Silver,8057,6417,1021,619,12.67,79.65
+Yes,Apollo Gold,8167,6456,1033,678,12.65,79.05

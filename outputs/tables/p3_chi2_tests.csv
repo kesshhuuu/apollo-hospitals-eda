@@ -1,0 +1,10 @@
+feature,chi2_stat,dof,p_value,cramers_v,significant_005
+reminder_type,2104.43,3,0.0000e+00,0.1702,True
+prior_noshow_bucket,263.94,3,6.3153e-57,0.0603,True
+apollo_member,167.8,1,2.2381e-38,0.0481,True
+membership_type,168.12,2,3.1191e-37,0.0481,True
+repeat_visit,20264.17,1,0.0000e+00,0.5281,True
+age_group,184.8,5,5.0382e-38,0.0504,True
+patient_gender,0.51,1,4.7630e-01,0.0026,False
+patient_chronic_condition,7.42,5,1.9135e-01,0.0101,False
+visit_reason,11.76,13,5.4740e-01,0.0127,False

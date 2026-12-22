@@ -1,0 +1,5 @@
+prior_noshow_bucket,resolved_appointments,completed_count,no_show_count,cancelled_count,no_show_rate_pct,completion_rate_pct
+0 Prior No-Shows,63014,48438,9549,5027,15.15,76.87
+1 Prior No-Show,8502,6106,1723,673,20.27,71.82
+2 Prior No-Shows,983,637,262,84,26.65,64.8
+3+ Prior No-Shows,153,94,50,9,32.68,61.44

@@ -1,0 +1,7 @@
+patient_chronic_condition,resolved_appointments,completed_count,no_show_count,cancelled_count,no_show_rate_pct,completion_rate_pct
+Asthma,9098,6856,1520,722,16.71,75.36
+Heart Disease,9155,6911,1494,750,16.32,75.49
+None,27144,20594,4314,2236,15.89,75.87
+Diabetes,9010,6874,1421,715,15.77,76.29
+Hypertension,9100,6993,1417,690,15.57,76.85
+Hypothyroidism,9145,7047,1418,680,15.51,77.06
